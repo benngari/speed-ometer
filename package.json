@@ -1,0 +1,17 @@
+{
+  "name": "speedtrack-gps-tracker",
+  "version": "1.0.0",
+  "description": "Professional GPS Speed & Location Tracker PWA",
+  "main": "index.html",
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "serve . -l 3000 --no-clipboard",
+    "preview": "serve . -l 4000",
+    "build:icons": "node generate-icons.js"
+  },
+  "devDependencies": {
+    "serve": "^14.2.3"
+  },
+  "keywords": ["gps", "speedometer", "pwa", "tracker"],
+  "license": "MIT"
+}

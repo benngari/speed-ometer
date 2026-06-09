@@ -1,0 +1,54 @@
+{
+  "name": "SpeedTrack — GPS Tracker",
+  "short_name": "SpeedTrack",
+  "description": "Professional GPS Speed & Location Tracker with trip statistics, map, and export.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0e1a",
+  "theme_color": "#0a0e1a",
+  "categories": ["navigation", "travel", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-144.svg",
+      "sizes": "144x144",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-96.svg",
+      "sizes": "96x96",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Start Tracking",
+      "short_name": "Track",
+      "description": "Jump straight to the GPS dashboard",
+      "url": "./index.html#dashboard",
+      "icons": [{ "src": "icons/icon-96.svg", "sizes": "96x96" }]
+    },
+    {
+      "name": "Trip History",
+      "short_name": "History",
+      "description": "View saved trips",
+      "url": "./index.html#history",
+      "icons": [{ "src": "icons/icon-96.svg", "sizes": "96x96" }]
+    }
+  ],
+  "prefer_related_applications": false
+}
